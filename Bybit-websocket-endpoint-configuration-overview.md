@@ -10,5 +10,4 @@
 - `websocket_base_uri`
 - `max_subscriptions_per_stream`
 - `restful_base_uri`
-- `restful_path_userdata`
 - `exchange_type`
