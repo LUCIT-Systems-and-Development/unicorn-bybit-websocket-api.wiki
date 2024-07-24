@@ -1,0 +1,2 @@
+[UNICORN Bybit WebSocket API](https://github.com/LUCIT-Systems-and-Development/unicorn-bybit-websocket-api) and all other tools of the [UNICORN Trading Suite](https://github.com/LUCIT-Systems-and-Development/unicorn-trading-suite) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/LUCIT-Systems-and-Development/unicorn-bybit-websocket-api/blob/master/CONTRIBUTING.md).
