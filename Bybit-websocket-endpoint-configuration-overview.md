@@ -8,6 +8,9 @@
 ## Override connection settings of [`BybitWebSocketApiManager()`](https://unicorn-bybit-websocket-api.docs.lucit.tech/unicorn_bybit_websocket_api.html#unicorn_bybit_websocket_api.manager.BybitWebSocketApiManager)
 ### Parameter list
 - `websocket_base_uri`
+- 'api_version'
 - `args_limit`
-- `restful_base_uri`
-- `exchange_type`
+- `max_subscriptions_per_stream_spot`
+- `max_subscriptions_per_stream_linear`
+- `max_subscriptions_per_stream_inverse`
+- `max_subscriptions_per_stream_option`
